@@ -1,0 +1,1 @@
+Electronic design files for 'Robot in a Box' project. Users wishing to view the designs should also clone the library files used, available at https://github.com/mbjackson1/KiCad_Libraries, and set up appropriate paths in KiCad to point to the templates, footprints, 3D models, and schematic symbols.
